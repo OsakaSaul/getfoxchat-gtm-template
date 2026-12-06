@@ -24,7 +24,7 @@ The template asks Tag Manager for one permission only: to load scripts from `htt
 
 - The chat switches on once GetFoxChat confirms the site is yours. Publishing this tag in the container your homepage loads is that confirmation; it happens on your first visit after publishing.
 - A site on your own computer (localhost) or a staging address cannot be read by GetFoxChat, so put the tag on your live site.
-- Plans: [getfoxchat.com/pricing](https://getfoxchat.com/pricing). Help: [getfoxchat.com](https://getfoxchat.com).
+- Plans: [getfoxchat.com/pricing](https://getfoxchat.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=getfoxchat-gtm-template). Help: [getfoxchat.com](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=getfoxchat-gtm-template).
 
 ## Files
 
@@ -36,4 +36,4 @@ Licensed under the Apache License 2.0.
 
 ---
 
-Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=getfoxchat-gtm-template), [GetFoxChat](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=getfoxchat-gtm-template) and [MentionFox](https://mentionfox.com/?utm_source=github&utm_medium=readme&utm_campaign=getfoxchat-gtm-template). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
