@@ -33,3 +33,7 @@ The template asks Tag Manager for one permission only: to load scripts from `htt
 - `test/run-tests.mjs` — the same tests without Tag Manager: `node test/run-tests.mjs`.
 
 Licensed under the Apache License 2.0.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
